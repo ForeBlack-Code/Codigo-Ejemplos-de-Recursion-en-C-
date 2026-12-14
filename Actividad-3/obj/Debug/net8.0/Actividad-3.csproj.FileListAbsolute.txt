@@ -1,0 +1,14 @@
+/home/jhonatan/RiderProjects/Actividad-3/Actividad-3/bin/Debug/net8.0/Actividad-3
+/home/jhonatan/RiderProjects/Actividad-3/Actividad-3/bin/Debug/net8.0/Actividad-3.deps.json
+/home/jhonatan/RiderProjects/Actividad-3/Actividad-3/bin/Debug/net8.0/Actividad-3.runtimeconfig.json
+/home/jhonatan/RiderProjects/Actividad-3/Actividad-3/bin/Debug/net8.0/Actividad-3.dll
+/home/jhonatan/RiderProjects/Actividad-3/Actividad-3/bin/Debug/net8.0/Actividad-3.pdb
+/home/jhonatan/RiderProjects/Actividad-3/Actividad-3/obj/Debug/net8.0/Actividad-3.GeneratedMSBuildEditorConfig.editorconfig
+/home/jhonatan/RiderProjects/Actividad-3/Actividad-3/obj/Debug/net8.0/Actividad-3.AssemblyInfoInputs.cache
+/home/jhonatan/RiderProjects/Actividad-3/Actividad-3/obj/Debug/net8.0/Actividad-3.AssemblyInfo.cs
+/home/jhonatan/RiderProjects/Actividad-3/Actividad-3/obj/Debug/net8.0/Actividad-3.csproj.CoreCompileInputs.cache
+/home/jhonatan/RiderProjects/Actividad-3/Actividad-3/obj/Debug/net8.0/Actividad-3.dll
+/home/jhonatan/RiderProjects/Actividad-3/Actividad-3/obj/Debug/net8.0/refint/Actividad-3.dll
+/home/jhonatan/RiderProjects/Actividad-3/Actividad-3/obj/Debug/net8.0/Actividad-3.pdb
+/home/jhonatan/RiderProjects/Actividad-3/Actividad-3/obj/Debug/net8.0/Actividad-3.genruntimeconfig.cache
+/home/jhonatan/RiderProjects/Actividad-3/Actividad-3/obj/Debug/net8.0/ref/Actividad-3.dll
